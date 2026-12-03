@@ -12,7 +12,7 @@
 Чтобы иметь возможность получать обновления автотестов и других частей шаблона, выполните команду:
 
 ```
-git remote add -m main template https://github.com/Yandex-Practicum/go-magistr-lesson2-tpl.git 
+git remote add -m main template https://github.com/yandex-praktikum/go-magistr-lesson2-tpl.git 
 ```
 
 Для обновления кода автотестов выполните команду:
@@ -27,4 +27,4 @@ git fetch template && git checkout template/main .github
 
 Автотесты запускаются на любой коммит в репозиторий.
 
-Подробнее про локальный и автоматический запуск читайте в [README автотестов](https://github.com/Yandex-Practicum/go-autotests).
+Подробнее про локальный и автоматический запуск читайте в [README автотестов](https://sourcecraft.dev/practicum/go-autotests).
